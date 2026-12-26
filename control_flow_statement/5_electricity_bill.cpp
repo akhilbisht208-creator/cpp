@@ -33,6 +33,5 @@ int main() {
     }
 
     cout << "Your total electricity bill is Rs. " << bill << endl;
-
     return 0;
-}
+    }
